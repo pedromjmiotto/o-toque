@@ -1,0 +1,22 @@
+name,category,method,tris_budget,tris_actual,status,script,notes
+Char_Traveler_01,Char,MetaHuman + roupa propria,0,352,blockout,blender/scenes/blockout_clearing.py,Corpo e rosto MetaHuman; contagem medida na Unreal; budget 0 = nao validado no Blender
+Char_Traveler_Cape_01,Char,BL-script + Chaos Cloth,15000,0,planned,,Capa com capuz fundo
+Prop_Glove_01,Prop,BL-script,4000,12,blockout,blender/scenes/blockout_clearing.py,Luva de couro mao direita
+Prop_Backpack_01,Prop,BL-script + fisica,8000,12,blockout,blender/scenes/blockout_clearing.py,
+Rock_Glow_01,Rock,BL-script + UE-fx,20000,320,blockout,blender/scenes/blockout_clearing.py,Malha densa na area do toque (membrana)
+Rock_Glow_02,Rock,BL-script,3000,80,blockout,blender/scenes/blockout_clearing.py,Caminho de pedras
+Rock_Glow_03,Rock,BL-script,3000,80,blockout,blender/scenes/blockout_clearing.py,Caminho de pedras
+Rock_Glow_04,Rock,BL-script,3000,80,blockout,blender/scenes/blockout_clearing.py,Caminho de pedras
+Rock_Glow_05,Rock,BL-script,3000,80,blockout,blender/scenes/blockout_clearing.py,Caminho de pedras
+Tree_Oak_01,Tree,BL-script,60000,420,blockout,blender/scenes/blockout_clearing.py,Mesma malha para madeira e cristal
+Tree_Oak_02,Tree,BL-script,60000,420,blockout,blender/scenes/blockout_clearing.py,
+Tree_Oak_03,Tree,BL-script,60000,420,blockout,blender/scenes/blockout_clearing.py,
+Tree_Oak_04,Tree,BL-script,60000,420,blockout,blender/scenes/blockout_clearing.py,
+Root_Moss_01,Root,BL-script,3000,156,blockout,blender/scenes/blockout_clearing.py,Raiz com veios
+Root_Moss_02,Root,BL-script,3000,220,blockout,blender/scenes/blockout_clearing.py,Raiz com veios
+Root_Moss_03,Root,BL-script,3000,124,blockout,blender/scenes/blockout_clearing.py,Raiz do tropeco
+Leaf_Oak_01,Leaf,BL-script + Niagara,8,2,blockout,blender/scenes/blockout_clearing.py,Card
+Ground_Forest_01,Ground,BL-script + UE-fx,60000,20000,blockout,blender/scenes/blockout_clearing.py,Terra para espelho
+Prop_Puddle_01,Prop,BL-script + UE-fx,500,22,blockout,blender/scenes/blockout_clearing.py,Reflexo planar cena 15
+Creature_Silhouette_01,Creature,BL-script,5000,180,blockout,blender/scenes/blockout_clearing.py,So em reflexos
+Creature_Hand_01,Creature,BL-script + refino,15000,140,blockout,blender/scenes/blockout_clearing.py,Close cena 8

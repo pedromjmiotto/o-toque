@@ -1,0 +1,14 @@
+action,shots,source_candidate,license,file,status,refinement
+Walk_Cautious,02,Game Animation Sample (Epic),a verificar,,planned,Cabeca baixa; passo curto; IK nos pes
+Stop_Edge,03,Game Animation Sample (Epic),a verificar,,planned,Respiracao aditiva; ombros sobem
+Glove_Remove,04,Keyframe proprio ou mocap celular,proprio,,planned,Dedos a mao no Control Rig
+Reach_Touch,05-06,Mixamo,a verificar,,planned,IK nos dedos ate o ponto da pedra; desaceleracao antes do contato
+Wonder_LookAround,07,Mixamo / Game Animation Sample,a verificar,,planned,Olhar sincronizado com o giro da camera
+Fingers_Twitch,09,Keyframe proprio,proprio,,planned,Curva rapida involuntaria
+Pull_Stuck,10,Keyframe sobre pose + mocap celular,proprio,,planned,Mao travada por IK; corpo puxa; soltura
+Stumble_FallSit,11,Mixamo,a verificar,,planned,Timing com a raiz; mochila escapa
+Sit_Breathe_Palm,13,Mixamo + keyframe,a verificar,,planned,Respiracao que acalma; braco a mao
+StandUp_PickUp,15,Mixamo,a verificar,,planned,Emendar sem corte; primeiro passo decidido
+Creature_HeadTilt,09,Keyframe proprio,proprio,,planned,Movimento lento sem antecipacao
+Creature_FingersSlide,08,Keyframe proprio,proprio,,planned,Dedos encaixam entre os dele
+Creature_Sink,12,Keyframe proprio,proprio,,planned,Afunda; mao espalmada por ultimo

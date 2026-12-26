@@ -1,0 +1,7142 @@
+[
+ {
+  "object": "Ground_Forest_01_001",
+  "asset": "Ground_Forest_01",
+  "collection": "Environment",
+  "location_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_001",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -26.4251,
+   -52.3726,
+   -0.0815
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   308.339
+  ],
+  "scale": [
+   1.0785,
+   1.0785,
+   1.0785
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_002",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   22.6402,
+   -64.1346,
+   0.3916
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   294.322
+  ],
+  "scale": [
+   1.0959,
+   1.0959,
+   1.0959
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_003",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   5.3823,
+   -20.1467,
+   0.061
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   316.697
+  ],
+  "scale": [
+   1.0767,
+   1.0767,
+   1.0767
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_004",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -66.3002,
+   1.1154,
+   -0.1963
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   38.562
+  ],
+  "scale": [
+   0.9117,
+   0.9117,
+   0.9117
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_005",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -69.3756,
+   -9.9531,
+   -0.1687
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   12.19
+  ],
+  "scale": [
+   1.1348,
+   1.1348,
+   1.1348
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_006",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -11.3221,
+   49.0278,
+   -0.4177
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   297.022
+  ],
+  "scale": [
+   1.0395,
+   1.0395,
+   1.0395
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_007",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -56.4297,
+   -41.5142,
+   -0.2454
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   171.762
+  ],
+  "scale": [
+   0.8898,
+   0.8898,
+   0.8898
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_008",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   19.115,
+   67.1563,
+   0.6188
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   106.005
+  ],
+  "scale": [
+   0.951,
+   0.951,
+   0.951
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_009",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   11.5654,
+   -15.4979,
+   0.1691
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   7.531
+  ],
+  "scale": [
+   0.927,
+   0.927,
+   0.927
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_010",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   53.7703,
+   -31.5586,
+   -0.6509
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   17.427
+  ],
+  "scale": [
+   1.078,
+   1.078,
+   1.078
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_011",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -28.7277,
+   47.419,
+   -0.36
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   276.926
+  ],
+  "scale": [
+   1.0306,
+   1.0306,
+   1.0306
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_012",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -47.891,
+   12.24,
+   0.1919
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   306.496
+  ],
+  "scale": [
+   1.0355,
+   1.0355,
+   1.0355
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_013",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   20.837,
+   -19.1404,
+   0.1745
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   284.06
+  ],
+  "scale": [
+   0.8594,
+   0.8594,
+   0.8594
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_014",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   7.1617,
+   -65.5817,
+   0.3119
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   124.841
+  ],
+  "scale": [
+   1.0614,
+   1.0614,
+   1.0614
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_015",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   27.06,
+   -10.8612,
+   0.0425
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   257.18
+  ],
+  "scale": [
+   1.0983,
+   1.0983,
+   1.0983
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_016",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -27.8779,
+   12.8343,
+   0.0419
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   61.334
+  ],
+  "scale": [
+   0.8504,
+   0.8504,
+   0.8504
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_017",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -7.0223,
+   -30.035,
+   -0.7335
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   103.8
+  ],
+  "scale": [
+   1.0752,
+   1.0752,
+   1.0752
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_018",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   44.1569,
+   29.8492,
+   -0.8608
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   1.57
+  ],
+  "scale": [
+   0.9972,
+   0.9972,
+   0.9972
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_019",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -38.3855,
+   11.1636,
+   0.373
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   250.275
+  ],
+  "scale": [
+   1.0976,
+   1.0976,
+   1.0976
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_020",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   3.7795,
+   56.2706,
+   0.2869
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   213.32
+  ],
+  "scale": [
+   1.1372,
+   1.1372,
+   1.1372
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_021",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   34.4168,
+   -31.8093,
+   -0.514
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   208.083
+  ],
+  "scale": [
+   0.8977,
+   0.8977,
+   0.8977
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_022",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -12.2816,
+   38.5711,
+   -0.7606
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   337.784
+  ],
+  "scale": [
+   0.9195,
+   0.9195,
+   0.9195
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_023",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -52.2023,
+   -1.6555,
+   0.4036
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   39.572
+  ],
+  "scale": [
+   1.041,
+   1.041,
+   1.041
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_024",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -69.1189,
+   25.2324,
+   -0.5393
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   176.505
+  ],
+  "scale": [
+   1.1473,
+   1.1473,
+   1.1473
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_025",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   39.6856,
+   10.9539,
+   -0.3828
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   226.056
+  ],
+  "scale": [
+   0.9567,
+   0.9567,
+   0.9567
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_026",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   56.3217,
+   -27.9379,
+   -0.3372
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   334.262
+  ],
+  "scale": [
+   1.1176,
+   1.1176,
+   1.1176
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_027",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   29.2943,
+   14.1555,
+   -0.1213
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   151.967
+  ],
+  "scale": [
+   1.0438,
+   1.0438,
+   1.0438
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_028",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   11.9843,
+   -6.5692,
+   0.3795
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   74.202
+  ],
+  "scale": [
+   0.929,
+   0.929,
+   0.929
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_029",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -3.8852,
+   24.6228,
+   -0.5752
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   136.55
+  ],
+  "scale": [
+   1.1152,
+   1.1152,
+   1.1152
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_030",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -65.8996,
+   30.2238,
+   -0.8025
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   339.811
+  ],
+  "scale": [
+   0.8881,
+   0.8881,
+   0.8881
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_031",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   22.0693,
+   73.9644,
+   0.394
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   125.455
+  ],
+  "scale": [
+   0.948,
+   0.948,
+   0.948
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_032",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   48.2887,
+   -32.3107,
+   -0.7571
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   312.479
+  ],
+  "scale": [
+   0.9851,
+   0.9851,
+   0.9851
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_033",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -17.1313,
+   25.2979,
+   -0.4846
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   61.038
+  ],
+  "scale": [
+   0.9816,
+   0.9816,
+   0.9816
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_034",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -71.6156,
+   -5.7457,
+   -0.0585
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   208.501
+  ],
+  "scale": [
+   0.8878,
+   0.8878,
+   0.8878
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_035",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -49.7927,
+   -57.4356,
+   0.3528
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   231.372
+  ],
+  "scale": [
+   1.059,
+   1.059,
+   1.059
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_036",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -66.1568,
+   40.2349,
+   -0.6122
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   96.294
+  ],
+  "scale": [
+   1.0764,
+   1.0764,
+   1.0764
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_037",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -55.599,
+   -37.8578,
+   -0.4026
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   260.401
+  ],
+  "scale": [
+   1.1424,
+   1.1424,
+   1.1424
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_038",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -16.3575,
+   55.7133,
+   -0.2971
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   217.042
+  ],
+  "scale": [
+   0.9546,
+   0.9546,
+   0.9546
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_039",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -62.9128,
+   -7.6219,
+   -0.0022
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   118.107
+  ],
+  "scale": [
+   0.9068,
+   0.9068,
+   0.9068
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_040",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   7.416,
+   57.5076,
+   0.394
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   59.257
+  ],
+  "scale": [
+   1.0474,
+   1.0474,
+   1.0474
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_041",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   47.892,
+   54.5977,
+   -0.4873
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   138.324
+  ],
+  "scale": [
+   1.1451,
+   1.1451,
+   1.1451
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_042",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -33.2368,
+   -12.7055,
+   0.333
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   263.985
+  ],
+  "scale": [
+   0.9805,
+   0.9805,
+   0.9805
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_043",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -21.1843,
+   57.6289,
+   -0.0873
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   39.34
+  ],
+  "scale": [
+   1.1234,
+   1.1234,
+   1.1234
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_044",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -48.5673,
+   -40.2065,
+   -0.2337
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   74.32
+  ],
+  "scale": [
+   0.9665,
+   0.9665,
+   0.9665
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_045",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -39.9996,
+   -2.2556,
+   0.5704
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   4.542
+  ],
+  "scale": [
+   1.1063,
+   1.1063,
+   1.1063
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_046",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   13.3685,
+   -35.588,
+   0.0871
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   249.638
+  ],
+  "scale": [
+   1.0001,
+   1.0001,
+   1.0001
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_047",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -74.386,
+   -12.158,
+   -0.4242
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   166.781
+  ],
+  "scale": [
+   0.8925,
+   0.8925,
+   0.8925
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_048",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -19.612,
+   9.9512,
+   -0.3233
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   1.986
+  ],
+  "scale": [
+   0.9227,
+   0.9227,
+   0.9227
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_049",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   67.9647,
+   28.574,
+   -0.0589
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   252.418
+  ],
+  "scale": [
+   1.0262,
+   1.0262,
+   1.0262
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_050",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   2.3237,
+   17.6389,
+   -0.1654
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   304.558
+  ],
+  "scale": [
+   1.0504,
+   1.0504,
+   1.0504
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_051",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   26.43,
+   -66.9011,
+   0.2536
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   244.655
+  ],
+  "scale": [
+   1.0425,
+   1.0425,
+   1.0425
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_052",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   59.93,
+   41.9954,
+   -0.3835
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   155.71
+  ],
+  "scale": [
+   0.9279,
+   0.9279,
+   0.9279
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_053",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   56.177,
+   44.681,
+   -0.4676
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   322.108
+  ],
+  "scale": [
+   0.9227,
+   0.9227,
+   0.9227
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_054",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -16.1432,
+   -15.1532,
+   -0.4999
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   256.734
+  ],
+  "scale": [
+   1.0389,
+   1.0389,
+   1.0389
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_055",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -59.4694,
+   20.1434,
+   -0.317
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   305.799
+  ],
+  "scale": [
+   0.9948,
+   0.9948,
+   0.9948
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_056",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -43.6855,
+   -50.6545,
+   0.1593
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   223.765
+  ],
+  "scale": [
+   0.9728,
+   0.9728,
+   0.9728
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_057",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -23.992,
+   -67.1137,
+   -0.1065
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   322.018
+  ],
+  "scale": [
+   0.9484,
+   0.9484,
+   0.9484
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_058",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -59.7803,
+   -20.4585,
+   -0.2235
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   139.935
+  ],
+  "scale": [
+   0.997,
+   0.997,
+   0.997
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_059",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   17.1103,
+   -52.7174,
+   0.1012
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   13.732
+  ],
+  "scale": [
+   1.013,
+   1.013,
+   1.013
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_060",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -37.1613,
+   -22.8916,
+   -0.0993
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   257.838
+  ],
+  "scale": [
+   1.1354,
+   1.1354,
+   1.1354
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_061",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -20.3755,
+   -56.5737,
+   -0.1262
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   186.919
+  ],
+  "scale": [
+   0.8803,
+   0.8803,
+   0.8803
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_062",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -23.6046,
+   -35.2865,
+   -0.7058
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   194.773
+  ],
+  "scale": [
+   1.0652,
+   1.0652,
+   1.0652
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_063",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   49.3283,
+   -50.7842,
+   -0.4563
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   230.134
+  ],
+  "scale": [
+   1.0987,
+   1.0987,
+   1.0987
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_064",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   4.2386,
+   -53.0096,
+   0.2212
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   147.726
+  ],
+  "scale": [
+   1.1344,
+   1.1344,
+   1.1344
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_065",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   6.4759,
+   -70.9436,
+   0.3116
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   356.5
+  ],
+  "scale": [
+   0.9051,
+   0.9051,
+   0.9051
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_066",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   4.2164,
+   71.7752,
+   0.2049
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   262.478
+  ],
+  "scale": [
+   1.0342,
+   1.0342,
+   1.0342
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_067",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   54.4988,
+   29.4295,
+   -0.398
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   90.885
+  ],
+  "scale": [
+   0.9646,
+   0.9646,
+   0.9646
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_068",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -49.9437,
+   40.7907,
+   -0.2395
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   4.791
+  ],
+  "scale": [
+   0.9756,
+   0.9756,
+   0.9756
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_069",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   4.8889,
+   41.8582,
+   -0.3095
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   226.283
+  ],
+  "scale": [
+   1.0525,
+   1.0525,
+   1.0525
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_070",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -25.5503,
+   -41.5438,
+   -0.5027
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   39.333
+  ],
+  "scale": [
+   0.941,
+   0.941,
+   0.941
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_071",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   52.8943,
+   45.9118,
+   -0.5219
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   338.375
+  ],
+  "scale": [
+   1.0081,
+   1.0081,
+   1.0081
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_072",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   47.7499,
+   35.981,
+   -0.6392
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   357.923
+  ],
+  "scale": [
+   1.1383,
+   1.1383,
+   1.1383
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_073",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -40.9891,
+   2.6458,
+   0.4489
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   76.325
+  ],
+  "scale": [
+   0.8888,
+   0.8888,
+   0.8888
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_074",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -21.6656,
+   -70.653,
+   -0.1447
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   291.446
+  ],
+  "scale": [
+   1.0403,
+   1.0403,
+   1.0403
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_075",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -36.1238,
+   28.8783,
+   -0.2475
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   231.192
+  ],
+  "scale": [
+   1.0662,
+   1.0662,
+   1.0662
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_076",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   68.4773,
+   -7.9158,
+   0.6059
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   127.127
+  ],
+  "scale": [
+   1.0416,
+   1.0416,
+   1.0416
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_077",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   68.2501,
+   -20.3046,
+   0.0031
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   168.516
+  ],
+  "scale": [
+   0.9383,
+   0.9383,
+   0.9383
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_078",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -41.9307,
+   -40.9731,
+   -0.0406
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   280.745
+  ],
+  "scale": [
+   0.9908,
+   0.9908,
+   0.9908
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_079",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -45.4941,
+   -44.344,
+   -0.1086
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   96.273
+  ],
+  "scale": [
+   0.9628,
+   0.9628,
+   0.9628
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_080",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   18.61,
+   60.0462,
+   0.2992
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   353.841
+  ],
+  "scale": [
+   1.0536,
+   1.0536,
+   1.0536
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_081",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   51.0653,
+   -3.079,
+   -0.1776
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   0.97
+  ],
+  "scale": [
+   1.0665,
+   1.0665,
+   1.0665
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_082",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -62.2832,
+   24.0878,
+   -0.5465
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   128.872
+  ],
+  "scale": [
+   1.0463,
+   1.0463,
+   1.0463
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_083",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   37.5211,
+   -3.2951,
+   0.0451
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   172.638
+  ],
+  "scale": [
+   0.9785,
+   0.9785,
+   0.9785
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_084",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -25.1224,
+   45.1235,
+   -0.5601
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   237.335
+  ],
+  "scale": [
+   0.9587,
+   0.9587,
+   0.9587
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_085",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   70.7486,
+   -15.6242,
+   0.3151
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   307.6
+  ],
+  "scale": [
+   0.8671,
+   0.8671,
+   0.8671
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_086",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -14.792,
+   67.0196,
+   -0.2378
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   282.254
+  ],
+  "scale": [
+   0.8921,
+   0.8921,
+   0.8921
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_087",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   33.7198,
+   -49.4995,
+   -0.2942
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   227.938
+  ],
+  "scale": [
+   0.8545,
+   0.8545,
+   0.8545
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_088",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -55.9442,
+   -52.3274,
+   -0.0215
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   75.51
+  ],
+  "scale": [
+   0.8716,
+   0.8716,
+   0.8716
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_089",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   60.7278,
+   45.9753,
+   -0.2113
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   90.01
+  ],
+  "scale": [
+   0.8805,
+   0.8805,
+   0.8805
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_090",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -53.0739,
+   48.9766,
+   -0.1606
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   307.503
+  ],
+  "scale": [
+   0.9057,
+   0.9057,
+   0.9057
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_091",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   72.0459,
+   23.5902,
+   0.0909
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   124.72
+  ],
+  "scale": [
+   0.8958,
+   0.8958,
+   0.8958
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_092",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -22.4389,
+   7.299,
+   -0.0306
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   285.003
+  ],
+  "scale": [
+   0.9004,
+   0.9004,
+   0.9004
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_093",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   3.9872,
+   65.0437,
+   0.2962
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   240.645
+  ],
+  "scale": [
+   1.1182,
+   1.1182,
+   1.1182
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_094",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -9.9286,
+   55.7614,
+   -0.4551
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   71.053
+  ],
+  "scale": [
+   1.0578,
+   1.0578,
+   1.0578
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_095",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   48.9233,
+   -43.3437,
+   -0.4483
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   267.088
+  ],
+  "scale": [
+   0.9816,
+   0.9816,
+   0.9816
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_096",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -37.2248,
+   -31.055,
+   -0.0974
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   199.823
+  ],
+  "scale": [
+   0.9293,
+   0.9293,
+   0.9293
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_097",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -21.9324,
+   -6.2759,
+   -0.1102
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   297.739
+  ],
+  "scale": [
+   0.992,
+   0.992,
+   0.992
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_098",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   12.5023,
+   60.6445,
+   0.3121
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   174.373
+  ],
+  "scale": [
+   1.1216,
+   1.1216,
+   1.1216
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_099",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -11.9058,
+   62.6582,
+   -0.3151
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   88.764
+  ],
+  "scale": [
+   0.8994,
+   0.8994,
+   0.8994
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_100",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -8.9813,
+   -47.5338,
+   -0.5813
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   57.729
+  ],
+  "scale": [
+   0.9462,
+   0.9462,
+   0.9462
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_101",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -49.148,
+   -3.9761,
+   0.5012
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   239.508
+  ],
+  "scale": [
+   1.1022,
+   1.1022,
+   1.1022
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_102",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   33.779,
+   8.4713,
+   -0.1164
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   153.293
+  ],
+  "scale": [
+   1.15,
+   1.15,
+   1.15
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_103",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -26.1027,
+   2.7523,
+   0.2161
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   64.987
+  ],
+  "scale": [
+   0.9581,
+   0.9581,
+   0.9581
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_104",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   8.3163,
+   42.6409,
+   -0.1652
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   7.402
+  ],
+  "scale": [
+   0.8638,
+   0.8638,
+   0.8638
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_105",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -59.0836,
+   9.0444,
+   0.1616
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   291.096
+  ],
+  "scale": [
+   0.8782,
+   0.8782,
+   0.8782
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_106",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   40.8392,
+   1.1571,
+   -0.178
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   174.483
+  ],
+  "scale": [
+   1.1193,
+   1.1193,
+   1.1193
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_107",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   9.2594,
+   38.999,
+   -0.2311
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   76.81
+  ],
+  "scale": [
+   0.9747,
+   0.9747,
+   0.9747
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_108",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   61.8732,
+   -8.5127,
+   0.2476
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   121.898
+  ],
+  "scale": [
+   1.1085,
+   1.1085,
+   1.1085
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_109",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   16.8792,
+   0.833,
+   0.4001
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   122.872
+  ],
+  "scale": [
+   1.0836,
+   1.0836,
+   1.0836
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_110",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   1.8242,
+   28.9097,
+   -0.1815
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   102.294
+  ],
+  "scale": [
+   0.9526,
+   0.9526,
+   0.9526
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_111",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -7.1481,
+   4.9928,
+   -0.1032
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   199.45
+  ],
+  "scale": [
+   1.098,
+   1.098,
+   1.098
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_112",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -3.2946,
+   66.2252,
+   0.202
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   127.864
+  ],
+  "scale": [
+   0.9981,
+   0.9981,
+   0.9981
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_113",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   29.8827,
+   56.4803,
+   0.0853
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   181.35
+  ],
+  "scale": [
+   0.9315,
+   0.9315,
+   0.9315
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_114",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   66.3271,
+   -36.0612,
+   -0.0074
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   350.998
+  ],
+  "scale": [
+   1.0464,
+   1.0464,
+   1.0464
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_115",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   8.9271,
+   66.4901,
+   0.3281
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   119.123
+  ],
+  "scale": [
+   0.9451,
+   0.9451,
+   0.9451
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_116",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   51.0,
+   -54.4298,
+   -0.3691
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   45.925
+  ],
+  "scale": [
+   1.1418,
+   1.1418,
+   1.1418
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_117",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -56.7567,
+   -8.6823,
+   0.0353
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   282.318
+  ],
+  "scale": [
+   0.862,
+   0.862,
+   0.862
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_118",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -64.1181,
+   -38.9042,
+   -0.4757
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   196.344
+  ],
+  "scale": [
+   0.8649,
+   0.8649,
+   0.8649
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_119",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   42.5904,
+   59.554,
+   -0.4186
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   39.06
+  ],
+  "scale": [
+   0.8639,
+   0.8639,
+   0.8639
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_120",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -51.833,
+   32.418,
+   -0.0548
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   219.127
+  ],
+  "scale": [
+   1.0474,
+   1.0474,
+   1.0474
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_121",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   24.0385,
+   -53.5532,
+   0.0265
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   222.012
+  ],
+  "scale": [
+   1.038,
+   1.038,
+   1.038
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_122",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -15.2615,
+   -1.9109,
+   -0.052
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   76.501
+  ],
+  "scale": [
+   1.0501,
+   1.0501,
+   1.0501
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_123",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -50.7801,
+   -10.2717,
+   0.1561
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   225.1
+  ],
+  "scale": [
+   0.9022,
+   0.9022,
+   0.9022
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_124",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   2.3408,
+   -24.1326,
+   -0.0372
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   312.914
+  ],
+  "scale": [
+   0.9765,
+   0.9765,
+   0.9765
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_125",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -45.6383,
+   -27.2212,
+   0.1326
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   329.07
+  ],
+  "scale": [
+   1.0467,
+   1.0467,
+   1.0467
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_126",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   8.1075,
+   -8.9313,
+   0.0992
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   313.892
+  ],
+  "scale": [
+   0.8916,
+   0.8916,
+   0.8916
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_127",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -72.2877,
+   -25.2753,
+   -0.5775
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   202.357
+  ],
+  "scale": [
+   0.9274,
+   0.9274,
+   0.9274
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_128",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -59.2831,
+   -35.1654,
+   -0.5221
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   66.519
+  ],
+  "scale": [
+   0.8603,
+   0.8603,
+   0.8603
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_129",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -34.4331,
+   -55.5667,
+   0.0519
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   155.043
+  ],
+  "scale": [
+   1.0425,
+   1.0425,
+   1.0425
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_130",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   47.8468,
+   -36.2086,
+   -0.6289
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   179.195
+  ],
+  "scale": [
+   1.0066,
+   1.0066,
+   1.0066
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_131",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   10.5892,
+   30.0626,
+   -0.0392
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   278.56
+  ],
+  "scale": [
+   0.9763,
+   0.9763,
+   0.9763
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_132",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -6.934,
+   -24.1272,
+   -0.6251
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   160.73
+  ],
+  "scale": [
+   0.8542,
+   0.8542,
+   0.8542
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_133",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   4.0373,
+   -39.2346,
+   -0.3728
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   213.791
+  ],
+  "scale": [
+   1.1479,
+   1.1479,
+   1.1479
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_134",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -28.2011,
+   -29.2492,
+   -0.4662
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   171.161
+  ],
+  "scale": [
+   0.9737,
+   0.9737,
+   0.9737
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_135",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   38.9247,
+   -31.5059,
+   -0.5555
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   29.853
+  ],
+  "scale": [
+   0.9917,
+   0.9917,
+   0.9917
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_136",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   47.838,
+   -10.1734,
+   -0.1121
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   225.682
+  ],
+  "scale": [
+   0.9781,
+   0.9781,
+   0.9781
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_137",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -0.7498,
+   50.1921,
+   -0.3265
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   246.154
+  ],
+  "scale": [
+   0.8865,
+   0.8865,
+   0.8865
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_138",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   28.1613,
+   72.3661,
+   0.0718
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   78.568
+  ],
+  "scale": [
+   0.8864,
+   0.8864,
+   0.8864
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_139",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -23.5943,
+   49.843,
+   -0.3857
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   6.4
+  ],
+  "scale": [
+   1.0658,
+   1.0658,
+   1.0658
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_140",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   31.0088,
+   20.3965,
+   -0.3732
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   162.28
+  ],
+  "scale": [
+   1.0733,
+   1.0733,
+   1.0733
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_141",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -14.2953,
+   -22.8672,
+   -0.7058
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   131.715
+  ],
+  "scale": [
+   1.0742,
+   1.0742,
+   1.0742
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_142",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -64.3916,
+   36.1334,
+   -0.6814
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   262.7
+  ],
+  "scale": [
+   0.8753,
+   0.8753,
+   0.8753
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_143",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -36.6609,
+   -50.513,
+   -0.0172
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   165.809
+  ],
+  "scale": [
+   1.1297,
+   1.1297,
+   1.1297
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_144",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   55.5807,
+   25.5815,
+   -0.3866
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   328.868
+  ],
+  "scale": [
+   0.8658,
+   0.8658,
+   0.8658
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_145",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -32.71,
+   -38.6681,
+   -0.131
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   4.104
+  ],
+  "scale": [
+   0.8544,
+   0.8544,
+   0.8544
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_146",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -31.0412,
+   -6.0821,
+   0.1343
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   140.022
+  ],
+  "scale": [
+   0.9437,
+   0.9437,
+   0.9437
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_147",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -35.5135,
+   69.268,
+   0.5914
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   344.772
+  ],
+  "scale": [
+   1.1005,
+   1.1005,
+   1.1005
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_148",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   70.8934,
+   7.061,
+   0.3715
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   113.861
+  ],
+  "scale": [
+   1.1346,
+   1.1346,
+   1.1346
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_149",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -28.5678,
+   -21.5124,
+   -0.0769
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   169.129
+  ],
+  "scale": [
+   0.8999,
+   0.8999,
+   0.8999
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_150",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -74.8397,
+   -17.756,
+   -0.5294
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   130.776
+  ],
+  "scale": [
+   1.0435,
+   1.0435,
+   1.0435
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_151",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -44.853,
+   0.7103,
+   0.6407
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   171.706
+  ],
+  "scale": [
+   1.0834,
+   1.0834,
+   1.0834
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_152",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -61.537,
+   -15.0733,
+   -0.0583
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   340.172
+  ],
+  "scale": [
+   1.0854,
+   1.0854,
+   1.0854
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_153",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -29.3633,
+   -40.0786,
+   -0.2981
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   105.26
+  ],
+  "scale": [
+   0.8682,
+   0.8682,
+   0.8682
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_154",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   12.8375,
+   4.3784,
+   0.2301
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   313.041
+  ],
+  "scale": [
+   1.0677,
+   1.0677,
+   1.0677
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_155",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   37.5811,
+   23.6316,
+   -0.4017
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   299.264
+  ],
+  "scale": [
+   1.0303,
+   1.0303,
+   1.0303
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_156",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -16.5725,
+   -26.0798,
+   -0.5928
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   210.481
+  ],
+  "scale": [
+   1.1429,
+   1.1429,
+   1.1429
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_157",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   58.7914,
+   19.0998,
+   -0.201
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   135.604
+  ],
+  "scale": [
+   1.0554,
+   1.0554,
+   1.0554
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_158",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   35.0778,
+   46.8328,
+   -0.4747
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   290.693
+  ],
+  "scale": [
+   0.935,
+   0.935,
+   0.935
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_159",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -54.1039,
+   3.5636,
+   0.42
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   115.749
+  ],
+  "scale": [
+   0.9304,
+   0.9304,
+   0.9304
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_160",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   45.7016,
+   48.9614,
+   -0.4906
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   211.191
+  ],
+  "scale": [
+   1.0948,
+   1.0948,
+   1.0948
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_161",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   27.4343,
+   28.9989,
+   -0.2551
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   103.868
+  ],
+  "scale": [
+   0.8922,
+   0.8922,
+   0.8922
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_162",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -55.036,
+   -20.8939,
+   0.0355
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   98.586
+  ],
+  "scale": [
+   1.1054,
+   1.1054,
+   1.1054
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_163",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -59.2625,
+   50.3732,
+   -0.3686
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   124.867
+  ],
+  "scale": [
+   0.8755,
+   0.8755,
+   0.8755
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_164",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   18.934,
+   27.0996,
+   -0.1615
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   287.06
+  ],
+  "scale": [
+   0.9101,
+   0.9101,
+   0.9101
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_165",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   35.5182,
+   -37.171,
+   -0.6919
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   111.409
+  ],
+  "scale": [
+   0.8673,
+   0.8673,
+   0.8673
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_166",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -63.8325,
+   -35.1663,
+   -0.5302
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   167.516
+  ],
+  "scale": [
+   0.912,
+   0.912,
+   0.912
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_167",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   34.4003,
+   -44.2174,
+   -0.6264
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   211.1
+  ],
+  "scale": [
+   0.8528,
+   0.8528,
+   0.8528
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_168",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   40.0455,
+   17.5461,
+   -0.3418
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   165.498
+  ],
+  "scale": [
+   0.8763,
+   0.8763,
+   0.8763
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_169",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   10.1643,
+   -73.1296,
+   0.3603
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   277.98
+  ],
+  "scale": [
+   0.9199,
+   0.9199,
+   0.9199
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_170",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   26.3561,
+   -31.3715,
+   -0.4381
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   318.634
+  ],
+  "scale": [
+   1.0066,
+   1.0066,
+   1.0066
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_171",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -5.0491,
+   -57.2246,
+   -0.3048
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   182.221
+  ],
+  "scale": [
+   0.9106,
+   0.9106,
+   0.9106
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_172",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   59.0494,
+   -45.1125,
+   -0.2179
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   69.233
+  ],
+  "scale": [
+   0.9042,
+   0.9042,
+   0.9042
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_173",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -7.5824,
+   -34.7014,
+   -0.6148
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   130.617
+  ],
+  "scale": [
+   1.0193,
+   1.0193,
+   1.0193
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_174",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -43.3937,
+   12.2209,
+   0.2692
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   280.67
+  ],
+  "scale": [
+   1.1071,
+   1.1071,
+   1.1071
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_175",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   48.0326,
+   1.3117,
+   -0.2372
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   16.054
+  ],
+  "scale": [
+   1.1491,
+   1.1491,
+   1.1491
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_176",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   58.0293,
+   30.5006,
+   -0.192
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   311.894
+  ],
+  "scale": [
+   0.9615,
+   0.9615,
+   0.9615
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_177",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -40.2925,
+   59.6559,
+   0.2745
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   283.445
+  ],
+  "scale": [
+   0.8968,
+   0.8968,
+   0.8968
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_178",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -74.4614,
+   -1.2456,
+   0.0164
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   124.172
+  ],
+  "scale": [
+   1.0058,
+   1.0058,
+   1.0058
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_179",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -27.5883,
+   51.0347,
+   -0.2896
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   33.871
+  ],
+  "scale": [
+   0.9114,
+   0.9114,
+   0.9114
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_180",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   63.9598,
+   31.9535,
+   -0.1606
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   211.216
+  ],
+  "scale": [
+   0.9141,
+   0.9141,
+   0.9141
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_181",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   60.235,
+   -31.5251,
+   -0.2214
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   153.342
+  ],
+  "scale": [
+   1.1339,
+   1.1339,
+   1.1339
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_182",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   74.8189,
+   13.3765,
+   0.4818
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   91.438
+  ],
+  "scale": [
+   0.8614,
+   0.8614,
+   0.8614
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_183",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -20.8936,
+   -10.7921,
+   -0.3187
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   358.061
+  ],
+  "scale": [
+   0.9635,
+   0.9635,
+   0.9635
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_184",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -33.7267,
+   -67.7598,
+   0.5297
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   18.359
+  ],
+  "scale": [
+   1.0172,
+   1.0172,
+   1.0172
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_185",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -32.1565,
+   65.3385,
+   0.4572
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   175.261
+  ],
+  "scale": [
+   1.1037,
+   1.1037,
+   1.1037
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_186",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -37.6013,
+   -35.1408,
+   0.0216
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   310.669
+  ],
+  "scale": [
+   1.042,
+   1.042,
+   1.042
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_187",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -18.9976,
+   68.4248,
+   -0.246
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   254.295
+  ],
+  "scale": [
+   0.877,
+   0.877,
+   0.877
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_188",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   66.1049,
+   7.3842,
+   0.2889
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   203.211
+  ],
+  "scale": [
+   1.0422,
+   1.0422,
+   1.0422
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_189",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   32.9359,
+   -67.5786,
+   -0.1171
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   65.761
+  ],
+  "scale": [
+   1.1049,
+   1.1049,
+   1.1049
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_190",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   34.8529,
+   -7.3709,
+   -0.0814
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   347.677
+  ],
+  "scale": [
+   1.1475,
+   1.1475,
+   1.1475
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_191",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -30.3342,
+   35.8549,
+   -0.1878
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   61.965
+  ],
+  "scale": [
+   1.1325,
+   1.1325,
+   1.1325
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_192",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -49.9001,
+   -50.7515,
+   0.2438
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   21.34
+  ],
+  "scale": [
+   1.0159,
+   1.0159,
+   1.0159
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_193",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -43.8191,
+   60.894,
+   0.3503
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   301.398
+  ],
+  "scale": [
+   0.8641,
+   0.8641,
+   0.8641
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_194",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -7.5059,
+   -54.0606,
+   -0.4615
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   20.076
+  ],
+  "scale": [
+   0.8934,
+   0.8934,
+   0.8934
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_195",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -46.1389,
+   -61.3928,
+   0.5036
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   338.177
+  ],
+  "scale": [
+   1.0531,
+   1.0531,
+   1.0531
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_196",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -23.7067,
+   -61.3358,
+   -0.1591
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   212.323
+  ],
+  "scale": [
+   0.9824,
+   0.9824,
+   0.9824
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_197",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   37.4486,
+   -13.0828,
+   -0.3695
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   169.461
+  ],
+  "scale": [
+   0.9615,
+   0.9615,
+   0.9615
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_198",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -12.9175,
+   3.6252,
+   -0.2176
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   44.692
+  ],
+  "scale": [
+   0.9944,
+   0.9944,
+   0.9944
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_199",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   54.4292,
+   -42.6055,
+   -0.3714
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   158.899
+  ],
+  "scale": [
+   1.0923,
+   1.0923,
+   1.0923
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_200",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -15.0364,
+   -8.1212,
+   -0.1028
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   168.443
+  ],
+  "scale": [
+   1.1238,
+   1.1238,
+   1.1238
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_201",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -70.1635,
+   31.4268,
+   -0.8061
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   56.504
+  ],
+  "scale": [
+   1.0999,
+   1.0999,
+   1.0999
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_202",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   59.3545,
+   -4.0098,
+   0.2902
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   336.232
+  ],
+  "scale": [
+   1.11,
+   1.11,
+   1.11
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_203",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   13.0765,
+   -74.9732,
+   0.3659
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   280.193
+  ],
+  "scale": [
+   1.1374,
+   1.1374,
+   1.1374
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_204",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   22.1022,
+   39.7201,
+   0.0054
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   303.21
+  ],
+  "scale": [
+   1.0385,
+   1.0385,
+   1.0385
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_205",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   21.8259,
+   -29.4327,
+   -0.2757
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   350.032
+  ],
+  "scale": [
+   0.9468,
+   0.9468,
+   0.9468
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_206",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   3.6655,
+   12.4336,
+   0.0061
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   171.914
+  ],
+  "scale": [
+   1.0385,
+   1.0385,
+   1.0385
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_207",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -16.7877,
+   -41.4625,
+   -0.7969
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   119.512
+  ],
+  "scale": [
+   1.0708,
+   1.0708,
+   1.0708
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_208",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   68.841,
+   21.6863,
+   0.2628
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   256.941
+  ],
+  "scale": [
+   1.016,
+   1.016,
+   1.016
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_209",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -39.7848,
+   -37.9412,
+   0.0655
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   158.03
+  ],
+  "scale": [
+   0.8948,
+   0.8948,
+   0.8948
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_210",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -28.8903,
+   -71.7319,
+   0.3453
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   148.241
+  ],
+  "scale": [
+   0.8967,
+   0.8967,
+   0.8967
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_211",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -0.2535,
+   26.1695,
+   -0.3692
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   205.557
+  ],
+  "scale": [
+   0.939,
+   0.939,
+   0.939
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_212",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -11.9976,
+   -36.4116,
+   -0.5877
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   93.842
+  ],
+  "scale": [
+   0.8828,
+   0.8828,
+   0.8828
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_213",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   25.1033,
+   63.7741,
+   0.4366
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   325.141
+  ],
+  "scale": [
+   0.8843,
+   0.8843,
+   0.8843
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_214",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -24.2923,
+   -11.9165,
+   -0.2484
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   227.16
+  ],
+  "scale": [
+   1.0863,
+   1.0863,
+   1.0863
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_215",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   27.385,
+   -45.2881,
+   -0.1089
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   201.579
+  ],
+  "scale": [
+   1.1006,
+   1.1006,
+   1.1006
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_216",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   70.4788,
+   -28.2426,
+   -0.0423
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   92.806
+  ],
+  "scale": [
+   0.9105,
+   0.9105,
+   0.9105
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_217",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -41.7836,
+   39.0706,
+   -0.1192
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   155.541
+  ],
+  "scale": [
+   0.9285,
+   0.9285,
+   0.9285
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_218",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -41.5014,
+   -12.4456,
+   0.4006
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   333.029
+  ],
+  "scale": [
+   0.8793,
+   0.8793,
+   0.8793
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_219",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   24.7941,
+   67.3142,
+   0.4416
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   149.629
+  ],
+  "scale": [
+   0.8987,
+   0.8987,
+   0.8987
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_220",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -53.0425,
+   -15.981,
+   0.1164
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   51.966
+  ],
+  "scale": [
+   1.0419,
+   1.0419,
+   1.0419
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_221",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -65.9797,
+   -16.0017,
+   -0.3515
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   290.528
+  ],
+  "scale": [
+   0.9523,
+   0.9523,
+   0.9523
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_222",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   64.7393,
+   -25.6136,
+   0.0211
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   159.483
+  ],
+  "scale": [
+   1.0869,
+   1.0869,
+   1.0869
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_223",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   24.6645,
+   -18.2071,
+   0.1745
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   66.895
+  ],
+  "scale": [
+   0.9806,
+   0.9806,
+   0.9806
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_224",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -33.029,
+   -22.28,
+   -0.0842
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   78.575
+  ],
+  "scale": [
+   1.0214,
+   1.0214,
+   1.0214
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_225",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -67.6114,
+   -3.9804,
+   -0.036
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   303.614
+  ],
+  "scale": [
+   1.0065,
+   1.0065,
+   1.0065
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_226",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -19.0928,
+   62.926,
+   -0.2495
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   256.183
+  ],
+  "scale": [
+   0.909,
+   0.909,
+   0.909
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_227",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -46.0461,
+   -20.3627,
+   0.0877
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   298.43
+  ],
+  "scale": [
+   1.1168,
+   1.1168,
+   1.1168
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_228",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   37.093,
+   59.7828,
+   -0.2395
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   274.061
+  ],
+  "scale": [
+   0.9026,
+   0.9026,
+   0.9026
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_229",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   68.6534,
+   17.5468,
+   0.3559
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   220.476
+  ],
+  "scale": [
+   1.0623,
+   1.0623,
+   1.0623
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_230",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -35.6741,
+   32.4954,
+   -0.2463
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   209.856
+  ],
+  "scale": [
+   0.9107,
+   0.9107,
+   0.9107
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_231",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -27.5275,
+   -33.6555,
+   -0.5874
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   249.207
+  ],
+  "scale": [
+   1.0059,
+   1.0059,
+   1.0059
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_232",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   62.4689,
+   20.097,
+   0.0446
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   186.645
+  ],
+  "scale": [
+   0.9543,
+   0.9543,
+   0.9543
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_233",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -17.0228,
+   -37.343,
+   -0.7177
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   303.087
+  ],
+  "scale": [
+   1.1094,
+   1.1094,
+   1.1094
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_234",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -10.5093,
+   -0.9789,
+   -0.1229
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   32.519
+  ],
+  "scale": [
+   0.9729,
+   0.9729,
+   0.9729
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_235",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   48.4133,
+   40.9214,
+   -0.4946
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   47.982
+  ],
+  "scale": [
+   1.0496,
+   1.0496,
+   1.0496
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_236",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   16.0881,
+   -25.83,
+   -0.0798
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   66.979
+  ],
+  "scale": [
+   1.0995,
+   1.0995,
+   1.0995
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_237",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   42.3373,
+   -63.1478,
+   -0.0523
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   13.201
+  ],
+  "scale": [
+   1.0607,
+   1.0607,
+   1.0607
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_238",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -45.4032,
+   37.9328,
+   -0.2011
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   128.216
+  ],
+  "scale": [
+   1.1296,
+   1.1296,
+   1.1296
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_239",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -37.9039,
+   -65.29,
+   0.6229
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   43.478
+  ],
+  "scale": [
+   1.0644,
+   1.0644,
+   1.0644
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_240",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -69.9204,
+   7.8892,
+   -0.3666
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   280.485
+  ],
+  "scale": [
+   1.1104,
+   1.1104,
+   1.1104
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_241",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -26.1362,
+   72.0384,
+   -0.034
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   104.955
+  ],
+  "scale": [
+   0.8823,
+   0.8823,
+   0.8823
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_242",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -35.2663,
+   -62.3876,
+   0.4387
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   160.718
+  ],
+  "scale": [
+   0.8577,
+   0.8577,
+   0.8577
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_243",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -60.5366,
+   -0.2287,
+   -0.0766
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   7.448
+  ],
+  "scale": [
+   1.1402,
+   1.1402,
+   1.1402
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_244",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   31.4657,
+   -7.9555,
+   -0.0989
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   222.868
+  ],
+  "scale": [
+   0.9004,
+   0.9004,
+   0.9004
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_245",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   37.1966,
+   52.0481,
+   -0.244
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   90.165
+  ],
+  "scale": [
+   1.0951,
+   1.0951,
+   1.0951
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_246",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   10.0326,
+   -19.0543,
+   0.0381
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   7.002
+  ],
+  "scale": [
+   1.1279,
+   1.1279,
+   1.1279
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_247",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -52.0017,
+   57.6252,
+   0.368
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   94.111
+  ],
+  "scale": [
+   1.1012,
+   1.1012,
+   1.1012
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_248",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   11.7421,
+   -26.0493,
+   0.0491
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   188.248
+  ],
+  "scale": [
+   1.0608,
+   1.0608,
+   1.0608
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_249",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -15.5896,
+   73.8673,
+   -0.0547
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   126.252
+  ],
+  "scale": [
+   0.8782,
+   0.8782,
+   0.8782
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_250",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   46.2664,
+   22.999,
+   -0.6022
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   16.261
+  ],
+  "scale": [
+   0.8869,
+   0.8869,
+   0.8869
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_251",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -3.7856,
+   47.8654,
+   -0.4578
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   210.925
+  ],
+  "scale": [
+   1.0785,
+   1.0785,
+   1.0785
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_252",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -68.9457,
+   -30.9484,
+   -0.5935
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   43.933
+  ],
+  "scale": [
+   0.9717,
+   0.9717,
+   0.9717
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_253",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -57.1175,
+   -46.564,
+   -0.1054
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   194.975
+  ],
+  "scale": [
+   0.9182,
+   0.9182,
+   0.9182
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_254",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   70.9448,
+   12.4791,
+   0.4292
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   52.999
+  ],
+  "scale": [
+   1.0219,
+   1.0219,
+   1.0219
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_255",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   64.5261,
+   -19.1645,
+   -0.0183
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   59.156
+  ],
+  "scale": [
+   1.0978,
+   1.0978,
+   1.0978
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_256",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   54.9191,
+   -7.6329,
+   -0.1009
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   249.793
+  ],
+  "scale": [
+   1.0291,
+   1.0291,
+   1.0291
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_257",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -36.0078,
+   41.6664,
+   0.0541
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   142.428
+  ],
+  "scale": [
+   1.1324,
+   1.1324,
+   1.1324
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_258",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   14.4221,
+   17.9922,
+   0.3736
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   121.877
+  ],
+  "scale": [
+   0.9221,
+   0.9221,
+   0.9221
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_259",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -42.3532,
+   -19.6937,
+   0.0408
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   257.59
+  ],
+  "scale": [
+   1.1029,
+   1.1029,
+   1.1029
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_260",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -53.7946,
+   -44.4035,
+   -0.0877
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   293.416
+  ],
+  "scale": [
+   1.1043,
+   1.1043,
+   1.1043
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_261",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -36.763,
+   14.9135,
+   0.3854
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   116.957
+  ],
+  "scale": [
+   0.894,
+   0.894,
+   0.894
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_262",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   22.7464,
+   -44.4837,
+   0.0574
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   89.742
+  ],
+  "scale": [
+   0.9766,
+   0.9766,
+   0.9766
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_263",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -28.1706,
+   -44.4888,
+   -0.1836
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   131.196
+  ],
+  "scale": [
+   1.0092,
+   1.0092,
+   1.0092
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_264",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   44.2922,
+   7.2067,
+   -0.3056
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   116.766
+  ],
+  "scale": [
+   0.9102,
+   0.9102,
+   0.9102
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_265",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -15.7055,
+   7.5206,
+   -0.3525
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   81.172
+  ],
+  "scale": [
+   0.9762,
+   0.9762,
+   0.9762
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_266",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -50.4466,
+   29.3109,
+   0.02
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   279.569
+  ],
+  "scale": [
+   1.1311,
+   1.1311,
+   1.1311
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_267",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -13.5317,
+   -32.5048,
+   -0.6041
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   291.337
+  ],
+  "scale": [
+   1.1153,
+   1.1153,
+   1.1153
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_268",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -28.8606,
+   67.9783,
+   0.2697
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   12.375
+  ],
+  "scale": [
+   1.0425,
+   1.0425,
+   1.0425
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_269",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -20.4328,
+   -45.4198,
+   -0.6282
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   330.455
+  ],
+  "scale": [
+   1.037,
+   1.037,
+   1.037
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_270",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -5.8641,
+   -50.6183,
+   -0.4191
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   223.653
+  ],
+  "scale": [
+   0.9252,
+   0.9252,
+   0.9252
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_271",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -19.3735,
+   0.6695,
+   0.0405
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   156.129
+  ],
+  "scale": [
+   1.1353,
+   1.1353,
+   1.1353
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_272",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -53.117,
+   -32.5057,
+   -0.3559
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   40.696
+  ],
+  "scale": [
+   0.9543,
+   0.9543,
+   0.9543
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_273",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -45.3987,
+   -56.0024,
+   0.4785
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   43.337
+  ],
+  "scale": [
+   1.0283,
+   1.0283,
+   1.0283
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_274",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -2.5895,
+   -66.9938,
+   0.1358
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   30.411
+  ],
+  "scale": [
+   1.0271,
+   1.0271,
+   1.0271
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_275",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   42.8738,
+   -41.6887,
+   -0.6554
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   158.392
+  ],
+  "scale": [
+   1.0035,
+   1.0035,
+   1.0035
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_276",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -14.3273,
+   51.9527,
+   -0.3565
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   329.612
+  ],
+  "scale": [
+   1.0232,
+   1.0232,
+   1.0232
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_277",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   2.6839,
+   -17.4635,
+   0.0394
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   87.624
+  ],
+  "scale": [
+   0.8764,
+   0.8764,
+   0.8764
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_278",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   14.928,
+   7.5078,
+   0.3309
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   302.309
+  ],
+  "scale": [
+   1.033,
+   1.033,
+   1.033
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_279",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -11.9892,
+   12.3937,
+   -0.2905
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   234.129
+  ],
+  "scale": [
+   0.9104,
+   0.9104,
+   0.9104
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_280",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -11.139,
+   23.8264,
+   -0.5589
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   165.918
+  ],
+  "scale": [
+   1.0144,
+   1.0144,
+   1.0144
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_281",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -7.9816,
+   -9.2471,
+   -0.0804
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   168.828
+  ],
+  "scale": [
+   0.9432,
+   0.9432,
+   0.9432
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_282",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -71.4937,
+   17.8338,
+   -0.4268
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   120.12
+  ],
+  "scale": [
+   0.9066,
+   0.9066,
+   0.9066
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_283",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -1.5748,
+   -39.7124,
+   -0.422
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   349.058
+  ],
+  "scale": [
+   0.9689,
+   0.9689,
+   0.9689
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_284",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   39.5348,
+   41.9962,
+   -0.6827
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   58.426
+  ],
+  "scale": [
+   1.1356,
+   1.1356,
+   1.1356
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_285",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   35.022,
+   41.6454,
+   -0.7155
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   200.395
+  ],
+  "scale": [
+   0.9974,
+   0.9974,
+   0.9974
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_286",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   43.2572,
+   64.5875,
+   -0.2306
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   316.214
+  ],
+  "scale": [
+   0.9148,
+   0.9148,
+   0.9148
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_287",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -65.1726,
+   -22.3654,
+   -0.6433
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   277.966
+  ],
+  "scale": [
+   0.8976,
+   0.8976,
+   0.8976
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_288",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   38.427,
+   -51.1849,
+   -0.4721
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   218.133
+  ],
+  "scale": [
+   0.9544,
+   0.9544,
+   0.9544
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_289",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   0.3327,
+   62.9862,
+   0.2945
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   186.118
+  ],
+  "scale": [
+   1.1003,
+   1.1003,
+   1.1003
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_290",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -43.7515,
+   -35.5699,
+   0.0342
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   264.749
+  ],
+  "scale": [
+   0.8828,
+   0.8828,
+   0.8828
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_291",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -57.7382,
+   4.6082,
+   0.2017
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   356.15
+  ],
+  "scale": [
+   1.0533,
+   1.0533,
+   1.0533
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_292",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   55.9428,
+   8.277,
+   0.1963
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   150.031
+  ],
+  "scale": [
+   1.0505,
+   1.0505,
+   1.0505
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_293",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   19.4664,
+   -15.8615,
+   0.348
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   243.124
+  ],
+  "scale": [
+   1.0349,
+   1.0349,
+   1.0349
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_294",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -20.9623,
+   39.6959,
+   -0.7701
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   295.63
+  ],
+  "scale": [
+   1.0053,
+   1.0053,
+   1.0053
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_295",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   36.5392,
+   -67.7563,
+   -0.1916
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   96.726
+  ],
+  "scale": [
+   1.0392,
+   1.0392,
+   1.0392
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_296",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   17.4078,
+   -10.1651,
+   0.5618
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   148.692
+  ],
+  "scale": [
+   0.881,
+   0.881,
+   0.881
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_297",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   1.9017,
+   59.3314,
+   0.2986
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   275.644
+  ],
+  "scale": [
+   1.0258,
+   1.0258,
+   1.0258
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_298",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   22.9663,
+   -71.6566,
+   0.5448
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   143.098
+  ],
+  "scale": [
+   1.1479,
+   1.1479,
+   1.1479
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_299",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -74.6077,
+   -21.7556,
+   -0.516
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   150.448
+  ],
+  "scale": [
+   1.0851,
+   1.0851,
+   1.0851
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_300",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   13.3637,
+   -44.3723,
+   -0.0619
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   136.642
+  ],
+  "scale": [
+   0.9857,
+   0.9857,
+   0.9857
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_301",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   18.5894,
+   -3.7647,
+   0.4546
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   103.703
+  ],
+  "scale": [
+   0.9558,
+   0.9558,
+   0.9558
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_302",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -73.2756,
+   21.7421,
+   -0.4573
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   140.646
+  ],
+  "scale": [
+   1.0166,
+   1.0166,
+   1.0166
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_303",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   9.3497,
+   -22.4501,
+   0.0501
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   233.352
+  ],
+  "scale": [
+   0.852,
+   0.852,
+   0.852
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_304",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   21.8406,
+   -8.4369,
+   0.3622
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   137.043
+  ],
+  "scale": [
+   0.94,
+   0.94,
+   0.94
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_305",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   65.5736,
+   35.0284,
+   -0.2562
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   289.063
+  ],
+  "scale": [
+   0.9807,
+   0.9807,
+   0.9807
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_306",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -68.3997,
+   4.7291,
+   -0.289
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   209.37
+  ],
+  "scale": [
+   0.8764,
+   0.8764,
+   0.8764
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_307",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -14.1017,
+   -39.3497,
+   -0.6859
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   116.592
+  ],
+  "scale": [
+   1.103,
+   1.103,
+   1.103
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_308",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   -45.0723,
+   16.2124,
+   0.2209
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   345.155
+  ],
+  "scale": [
+   0.9113,
+   0.9113,
+   0.9113
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_309",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   1.0422,
+   21.2355,
+   -0.2976
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   320.851
+  ],
+  "scale": [
+   1.1368,
+   1.1368,
+   1.1368
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_310",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   -41.1077,
+   -59.2077,
+   0.5495
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   17.079
+  ],
+  "scale": [
+   1.0195,
+   1.0195,
+   1.0195
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_311",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -24.6726,
+   37.4481,
+   -0.5071
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   107.935
+  ],
+  "scale": [
+   1.0109,
+   1.0109,
+   1.0109
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_312",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   29.2664,
+   51.8,
+   -0.1727
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   193.86
+  ],
+  "scale": [
+   1.1495,
+   1.1495,
+   1.1495
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_313",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   31.7526,
+   -35.1018,
+   -0.6248
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   140.226
+  ],
+  "scale": [
+   0.9573,
+   0.9573,
+   0.9573
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_314",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -35.2056,
+   21.3005,
+   0.0403
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   163.103
+  ],
+  "scale": [
+   0.8531,
+   0.8531,
+   0.8531
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_315",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   36.5818,
+   66.7047,
+   -0.2291
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   189.089
+  ],
+  "scale": [
+   0.8797,
+   0.8797,
+   0.8797
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_316",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   36.9227,
+   -25.9693,
+   -0.4991
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   180.327
+  ],
+  "scale": [
+   1.0446,
+   1.0446,
+   1.0446
+  ]
+ },
+ {
+  "object": "Tree_Oak_02_317",
+  "asset": "Tree_Oak_02",
+  "collection": "Trees",
+  "location_m": [
+   24.7854,
+   71.852,
+   0.3011
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   316.741
+  ],
+  "scale": [
+   1.1393,
+   1.1393,
+   1.1393
+  ]
+ },
+ {
+  "object": "Tree_Oak_04_318",
+  "asset": "Tree_Oak_04",
+  "collection": "Trees",
+  "location_m": [
+   -9.4179,
+   33.6935,
+   -0.7959
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   144.591
+  ],
+  "scale": [
+   1.0802,
+   1.0802,
+   1.0802
+  ]
+ },
+ {
+  "object": "Tree_Oak_03_319",
+  "asset": "Tree_Oak_03",
+  "collection": "Trees",
+  "location_m": [
+   -23.2704,
+   -53.7238,
+   -0.1193
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   248.968
+  ],
+  "scale": [
+   1.0739,
+   1.0739,
+   1.0739
+  ]
+ },
+ {
+  "object": "Tree_Oak_01_320",
+  "asset": "Tree_Oak_01",
+  "collection": "Trees",
+  "location_m": [
+   29.5512,
+   35.5178,
+   -0.3363
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   61.46
+  ],
+  "scale": [
+   0.9454,
+   0.9454,
+   0.9454
+  ]
+ },
+ {
+  "object": "Rock_Glow_01_001",
+  "asset": "Rock_Glow_01",
+  "collection": "Rocks",
+  "location_m": [
+   0.0,
+   0.0,
+   -0.05
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Rock_Glow_02_001",
+  "asset": "Rock_Glow_02",
+  "collection": "Rocks",
+  "location_m": [
+   7.0894,
+   12.4051,
+   0.1203
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   283.968
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Rock_Glow_03_001",
+  "asset": "Rock_Glow_03",
+  "collection": "Rocks",
+  "location_m": [
+   12.3247,
+   25.4014,
+   0.1972
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   37.991
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Rock_Glow_04_001",
+  "asset": "Rock_Glow_04",
+  "collection": "Rocks",
+  "location_m": [
+   19.3085,
+   39.8041,
+   0.105
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   237.166
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Rock_Glow_05_001",
+  "asset": "Rock_Glow_05",
+  "collection": "Rocks",
+  "location_m": [
+   26.6141,
+   56.2551,
+   0.1587
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   340.422
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_001",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   -1.72,
+   -30.0,
+   -0.4643
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   91.226
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_002",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   0.2685,
+   -30.0,
+   -0.3399
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   90.681
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_003",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -1.5459,
+   -27.0,
+   -0.3282
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   71.603
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_004",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -0.0188,
+   -27.0,
+   -0.2176
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   84.913
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_005",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -2.3596,
+   -24.0,
+   -0.2237
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   90.977
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_006",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -0.6564,
+   -24.0,
+   -0.1058
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   81.79
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_007",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -2.3128,
+   -21.0,
+   -0.0628
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   98.052
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_008",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -0.551,
+   -21.0,
+   0.0302
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   91.46
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_009",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -2.366,
+   -18.0,
+   0.0451
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   71.346
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_010",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   -0.36,
+   -18.0,
+   0.1038
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   101.613
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_011",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -2.4929,
+   -15.0,
+   0.0728
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   83.124
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_012",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -0.5782,
+   -15.0,
+   0.088
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   75.601
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_013",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -2.0976,
+   -12.0,
+   0.0349
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   63.894
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_014",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   -0.6814,
+   -12.0,
+   0.0355
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   97.859
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_01_015",
+  "asset": "Root_Moss_01",
+  "collection": "Roots",
+  "location_m": [
+   -1.9431,
+   -9.0,
+   0.0047
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   82.977
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_016",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   -0.0348,
+   -9.0,
+   0.0065
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   77.538
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_017",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   5.8804,
+   1.192,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   185.461
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_018",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   3.3152,
+   5.001,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   231.313
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_019",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   -1.192,
+   5.8804,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   270.754
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_020",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   -5.001,
+   3.3152,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   329.409
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_021",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   -5.8804,
+   -1.192,
+   -0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   379.694
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_022",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   -3.3152,
+   -5.001,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   426.72
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_023",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   1.192,
+   -5.8804,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   451.444
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_02_024",
+  "asset": "Root_Moss_02",
+  "collection": "Roots",
+  "location_m": [
+   5.001,
+   -3.3152,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   499.392
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Root_Moss_03_001",
+  "asset": "Root_Moss_03",
+  "collection": "Roots",
+  "location_m": [
+   -0.9,
+   -1.55,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   2.865
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Char_Traveler_01_001",
+  "asset": "Char_Traveler_01",
+  "collection": "Characters",
+  "location_m": [
+   0.0,
+   -1.95,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   -24.228
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Prop_Backpack_01_001",
+  "asset": "Prop_Backpack_01",
+  "collection": "Props",
+  "location_m": [
+   0.0,
+   -2.2,
+   0.85
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Prop_Glove_01_001",
+  "asset": "Prop_Glove_01",
+  "collection": "Props",
+  "location_m": [
+   -0.24,
+   -0.85,
+   0.78
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Prop_Puddle_01_001",
+  "asset": "Prop_Puddle_01",
+  "collection": "Props",
+  "location_m": [
+   -2.0313,
+   -6.464,
+   0.01
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   -24.228
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Creature_Silhouette_01_001",
+  "asset": "Creature_Silhouette_01",
+  "collection": "ReflectionOnly",
+  "location_m": [
+   -0.8207,
+   -1.5807,
+   0.0
+  ],
+  "rotation_deg": [
+   0.0,
+   0.0,
+   -24.228
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "object": "Creature_Hand_01_001",
+  "asset": "Creature_Hand_01",
+  "collection": "ReflectionOnly",
+  "location_m": [
+   0.16,
+   -0.3,
+   1.02
+  ],
+  "rotation_deg": [
+   -110.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ }
+]
