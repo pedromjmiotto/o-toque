@@ -8,7 +8,7 @@ Se o personagem ja existe, nao faz nada (apague o asset para refazer).
 
 import unreal
 
-PRESET = "Cameron"
+PRESET = "Aera"
 PATH = "/Game/OToque/Characters/MetaHuman/MH_Traveler"
 
 
