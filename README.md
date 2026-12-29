@@ -22,6 +22,8 @@ Instale o Blender (blender.org). Depois:
 
 (Ajuste o caminho do Blender para a versão instalada.)
 
+Na Unreal: abra `unreal/OToque/OToque.uproject` e rode `unreal/OToque/Python/otq_build_clearing.py` em *Tools > Execute Python Script*. Ele importa os FBX, monta `L_Clearing_Blockout`, cria o `MPC_Transform` e a sequência `LS_Teaser_Main` com os 17 planos. Pode rodar de novo: ele refaz tudo. A conversão de eixos tem autoteste: `python unreal/OToque/Python/otq_convert.py`.
+
 Para ver o animatic: abra `blender/source/L_Clearing_Blockout.blend` e aperte Play. A câmera troca sozinha nos marcadores de cada plano.
 
 ## Mocap pelo celular: o que você precisa

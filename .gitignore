@@ -1,2 +1,7 @@
 __pycache__/
 *.blend1
+# Unreal
+unreal/OToque/Binaries/
+unreal/OToque/DerivedDataCache/
+unreal/OToque/Intermediate/
+unreal/OToque/Saved/

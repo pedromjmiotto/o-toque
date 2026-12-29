@@ -260,3 +260,54 @@ def write_layout(objs, path):
             "scale": [round(v, 4) for v in o.scale],
         })
     Path(path).write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def drop_holds(keys):
+    """Remove amostras paradas no meio de um trecho sem movimento (mantem as pontas)."""
+    out = []
+    for i, k in enumerate(keys):
+        same = lambda a, b: {x: v for x, v in a.items() if x != "frame"} == {x: v for x, v in b.items() if x != "frame"}
+        if 0 < i < len(keys) - 1 and same(k, keys[i - 1]) and same(k, keys[i + 1]):
+            continue
+        out.append(k)
+    return out
+
+
+def write_animatic(scene, shots, end_frame, cams, objs, path):
+    """Planos, cameras e objetos animados, amostrados a cada frame, para a Unreal (metros, graus).
+
+    shots: [(frame_inicio, nome)]; cams: {numero_do_plano: camera}; objs: objetos animados.
+    Camera: forward = -Z local e up = +Y local, em coordenadas do Blender.
+    """
+    starts = [s for s, _ in shots] + [end_frame]
+    out_shots, out_cams = [], []
+    for i, (start, name) in enumerate(shots):
+        num = int(name[1:3])
+        cam_ob = cams.get(num)
+        out_shots.append({"name": name, "start_frame": start, "end_frame": starts[i + 1],
+                          "camera": cam_ob.name if cam_ob else None})
+        if cam_ob is None:
+            continue
+        frames = range(start, starts[i + 1]) if cam_ob.animation_data else [start]
+        keys = []
+        for fr in frames:
+            scene.frame_set(fr)
+            m = cam_ob.matrix_world.to_3x3()
+            keys.append({"frame": fr,
+                         "location_m": [round(v, 4) for v in cam_ob.matrix_world.translation],
+                         "forward": [round(v, 5) for v in (m @ Vector((0, 0, -1))).normalized()],
+                         "up": [round(v, 5) for v in (m @ Vector((0, 1, 0))).normalized()]})
+        out_cams.append({"name": cam_ob.name, "shot": name, "lens_mm": cam_ob.data.lens,
+                         "sensor_mm": cam_ob.data.sensor_width, "keys": drop_holds(keys)})
+    out_objs = []
+    for ob in objs:
+        keys = []
+        for fr in range(0, end_frame + 1):
+            scene.frame_set(fr)
+            keys.append({"frame": fr,
+                         "location_m": [round(v, 4) for v in ob.location],
+                         "rotation_deg": [round(math.degrees(v), 3) for v in ob.rotation_euler]})
+        out_objs.append({"object": ob.name, "keys": drop_holds(keys)})
+    scene.frame_set(0)
+    data = {"fps": FPS, "end_frame": end_frame, "shots": out_shots, "cameras": out_cams, "objects": out_objs}
+    Path(path).write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")

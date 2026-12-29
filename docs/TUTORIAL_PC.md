@@ -19,12 +19,7 @@ Tempo estimado: 2 a 4 horas, com boa parte do tempo sendo de download e instala�
 2. Baixe e instale o **Epic Games Launcher** (é um programa que gerencia a Unreal).
 3. Abra o Launcher, vá em **Unreal Engine** no menu da esquerda e clique em **Install**.
 4. Escolha a **versão 5.x mais recente** (5.4 ou superior). Deixe as opções padrão e instale. Isso demora bastante e ocupa cerca de 60 GB, então confira se há espaço no HD.
-5. Quando terminar, abra a Unreal e clique em **Create Project**.
-   - Modelo: **Games > Blank** ou **Film/Video & Live Events > Cinematic**. Se houver dúvida, escolha **Blank**.
-   - Nome do projeto: **OToque**.
-   - Escolha onde salvar: dentro da pasta do projeto que você vai receber (veja a Parte 2).
-   - Marque **Starter Content**: **não**.
-   - Clique em **Create**.
+5. Não precisa criar projeto: ele já vem pronto na pasta do projeto (veja a Parte 2 e a Parte 8).
 
 ### 1.3 Git e GitHub Desktop (para baixar o projeto)
 1. Acesse **desktop.github.com** e instale o **GitHub Desktop**.
@@ -132,9 +127,15 @@ Depois, em **Edit > Project Settings > Plugins > Python**, marque **Developer Mo
 
 ## Parte 8: rodar os scripts do projeto
 
-Quando o projeto da Unreal estiver pronto (quem está ajudando vai avisar), o passo é:
-1. Na Unreal, vá em **Tools > Execute Python Script** e escolha o arquivo indicado.
-2. Deixe o programa terminar e leia a mensagem final. Se aparecer erro, tire uma foto da tela.
+Antes, faça a Parte 3 (o Blender gera os arquivos que a Unreal lê).
+
+1. Abra a pasta **o-toque\unreal\OToque** e dê dois cliques em **OToque.uproject**.
+   - Se perguntar a versão da Unreal, escolha a que você instalou.
+   - Se perguntar se quer converter o projeto, escolha **More Options > Convert in-place**. Na dúvida, tire uma foto da tela.
+2. Na Unreal, vá em **Tools > Execute Python Script** e escolha o arquivo **o-toque\unreal\OToque\Python\otq_build_clearing.py**.
+3. Espere. Aparece uma barra "Montando a clareira". Pode levar alguns minutos.
+4. Abra **Window > Output Log**. A última linha deve começar com **OK:**. Se aparecer **AVISO** ou um erro em vermelho, copie o texto e mande.
+5. Para ver o animatic: no **Content Browser**, abra **OToque > Sequences > LS_Teaser_Main** e aperte Play no Sequencer. Clique no ícone de câmera da trilha **Camera Cuts** para ver pelas câmeras.
 
 ---
 

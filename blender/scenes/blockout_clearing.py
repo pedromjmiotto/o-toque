@@ -420,6 +420,8 @@ for name, me in meshes.items():
     otq.export_fbx([tmp], export_dir / f"{name}.fbx")
     bpy.data.objects.remove(tmp)
 otq.write_layout([o for o in placed if o.name.split("_")[0] != "Leaf"], export_dir / "layout_clearing.json")
+otq.write_animatic(scene, [(otq.sec(t), n) for t, n in SHOTS], otq.sec(END_S), CAM,
+                   [trav, pack, creature], export_dir / "animatic_clearing.json")
 
 otq.SOURCE.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(otq.SOURCE / "L_Clearing_Blockout.blend"))

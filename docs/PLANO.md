@@ -203,7 +203,12 @@ OToque/
 - **Poça do plano 15:** para o reflexo mostrar a criatura de corpo inteiro, a câmera precisa ficar a cerca de 18 cm do chão, com a poça logo à frente da lente, entre 0,4 e 1,7 m. Isso é física de reflexo, não escolha estética.
 - **Closes (planos 4, 6, 9 e 13):** o proxy não tem mãos nem rosto. Esses enquadramentos serão refeitos na Unreal com o MetaHuman.
 
-### Próxima etapa
+### Etapa 2: projeto da Unreal (escrito, falta rodar no PC)
+- `unreal/OToque/Python/otq_build_clearing.py` importa os FBX, monta `L_Clearing_Blockout` (com a lua, o céu e a névoa volumétrica), cria o `MPC_Transform` e a `LS_Teaser_Main`: 17 marcadores, cortes de câmera dos planos 1 a 15, o viajante, a mochila e a criatura animados, e `TransformProgress` com as chaves desta seção 1.
+- O Blender agora também grava `animatic_clearing.json`.
+- Conversão de eixos: (x, y, z) → (x, −y, z); rotação: roll = X, pitch = −Y, yaw = −Z. Tem autoteste em `otq_convert.py`.
+
+### Próxima etapa (o que falta da Etapa 2)
 Projeto da Unreal e animatic:
 - script Python que importa os FBX e monta a cena a partir de `layout_clearing.json`;
 - `MPC_Transform`;
