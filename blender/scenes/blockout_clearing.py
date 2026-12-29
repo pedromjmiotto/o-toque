@@ -2,7 +2,7 @@
 
 Gera, em escala real (metros):
 - terreno, 4 variantes de arvore, 5 pedras, 3 raizes, folha, poca;
-- proxies do viajante, mochila, luva, criatura e mao da criatura;
+- o viajante (blender/assets/char_traveler.py); proxies de mochila, luva, criatura e mao da criatura;
 - 15 cameras com os marcadores de tempo dos 17 planos (24 fps);
 - animatic simples: viajante andando, sentando e levantando, mochila caindo,
   chao virando espelho (rugosidade) e criatura visivel so em reflexos (Cycles).
@@ -25,7 +25,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "assets"))
 import otq  # noqa: E402
+import char_traveler  # noqa: E402
 from mathutils import Matrix, Vector  # noqa: E402
 
 SEED = 7
@@ -96,7 +98,6 @@ M_CANOPY = otq.material("M_Blk_Canopy", (0.03, 0.06, 0.035), 0.9)
 M_GROUND = otq.material("M_Blk_Ground", (0.05, 0.045, 0.035), 0.9)
 M_STONE = otq.material("M_Blk_Stone", (0.12, 0.13, 0.15), 0.6, (0.15, 0.45, 1.0), 0.7)
 M_ROOT = otq.material("M_Blk_Root", (0.06, 0.07, 0.04), 0.9, (0.15, 0.45, 1.0), 0.06)
-M_CHAR = otq.material("M_Blk_Char", (0.18, 0.17, 0.16), 0.8)
 M_PROP = otq.material("M_Blk_Prop", (0.25, 0.18, 0.1), 0.8)
 M_CREATURE = otq.material("M_Blk_Creature", (0.3, 0.3, 0.33), 0.7, (0.6, 0.65, 0.8), 0.5)  # marcador: emissao so na previa
 M_LEAF = otq.material("M_Blk_Leaf", (0.25, 0.15, 0.05), 0.8)
@@ -242,19 +243,16 @@ for k in range(60):
     ob = put("Leaf_Oak_01", k + 1, C_FOLIAGE, (math.cos(a) * r, math.sin(a) * r, rnd.uniform(0.3, 6.0)), rnd.uniform(0, 6))
     ob.rotation_euler.x = rnd.uniform(-1.2, 1.2)
 
-# ------------------------------------------------------------------ viajante (proxy; final = MetaHuman)
-bm = otq.new_bm()
-otq.bm_cylinder(bm, 0.42, 0.2, 1.48, segs=16)                                  # capa
-otq.bm_cylinder(bm, 0.2, 0.17, 1.42, segs=12)                                  # corpo
-otq.bm_ico(bm, 0.11, 2, (1, 1.1, 1.2), Matrix.Translation((0, 0.0, 1.62)))     # cabeca
-otq.bm_ico(bm, 0.16, 2, (1, 1.1, 1.15), Matrix.Translation((0, -0.03, 1.64)))  # capuz
-otq.bm_tube(bm, [(0.2, 0, 1.38), (0.24, 0.3, 1.15), (0.18, 0.55, 0.98)], 0.045, 8, 0.8)    # braco dir. estendido
-otq.bm_tube(bm, [(-0.2, 0, 1.38), (-0.24, 0.05, 1.05), (-0.22, 0.12, 0.82)], 0.045, 8, 0.8)  # braco esq.
-add_mesh("Char_Traveler_01", bm, M_CHAR)
+# ------------------------------------------------------------------ viajante (blender/assets/char_traveler.py)
+M_CHAR = [otq.material("M_Blk_Cloak", (0.035, 0.05, 0.075), 0.95),
+          otq.material("M_Blk_Tunic", (0.11, 0.09, 0.07), 0.9),
+          otq.material("M_Blk_Leather", (0.09, 0.045, 0.02), 0.6),
+          otq.material("M_Blk_Skin", (0.42, 0.24, 0.17), 0.55)]
+meshes[char_traveler.NAME] = char_traveler.build(M_CHAR)
 trav = put("Char_Traveler_01", 1, C_CHAR, T_TOUCH)
 
 bm = otq.new_bm(); otq.bm_box(bm, 0.32, 0.2, 0.45); add_mesh("Prop_Backpack_01", bm, M_PROP)
-pack = put("Prop_Backpack_01", 1, C_PROPS, T_TOUCH + Vector((0, -0.25, 0.85)))
+pack = put("Prop_Backpack_01", 1, C_PROPS, T_TOUCH + Vector((0, -0.38, 0.85)))
 
 bm = otq.new_bm(); otq.bm_box(bm, 0.09, 0.03, 0.2); add_mesh("Prop_Glove_01", bm, M_PROP)
 put("Prop_Glove_01", 1, C_PROPS, T_TOUCH + Vector((-0.24, 0.1, 0.78)))
@@ -318,14 +316,14 @@ key(trav, 38.2, T_SIT + Vector((0, 0, -0.8)), 0)              # "sentado" (proxy
 key(trav, 47.5, T_SIT + Vector((0, 0, -0.8)), 0)
 key(trav, 48.5, T_SIT, facing(PATH_DIR))                       # de pe, encarando o caminho
 
-pack_on = Vector((0, -0.25, 0.85))
+pack_on = Vector((0, -0.38, 0.85))
 # mochila acompanha o viajante ate escapar do ombro
 for t, base in [(5, path_pt(-16)), (9, path_pt(-11.5)), (9.01, path_pt(-8.6)), (12.5, path_pt(-6.2)),
                 (12.99, path_pt(-6.2)), (13, T_TOUCH), (37.3, T_TOUCH + Vector((0, -0.3, 0)))]:
     key(pack, t, base + pack_on)
 key(pack, 38.0, Vector((0.55, -1.6, 0.0)))
 key(pack, 48.0, Vector((0.55, -1.6, 0.0)))
-key(pack, 48.6, T_SIT + Vector((0, -0.25, 0.85)))
+key(pack, 48.6, T_SIT + Vector((0, -0.38, 0.85)))
 
 key(creature, 0, T_TOUCH + Vector((0, -0.9, 0)), 0)
 key(creature, 47.9, T_TOUCH + Vector((0, -0.9, 0)), 0)

@@ -1,5 +1,5 @@
 name,category,method,tris_budget,tris_actual,status,script,notes
-Char_Traveler_01,Char,MetaHuman + roupa propria,0,352,blockout,blender/scenes/blockout_clearing.py,Corpo e rosto MetaHuman; contagem medida na Unreal; budget 0 = nao validado no Blender
+Char_Traveler_01,Char,MetaHuman + roupa propria,0,5912,blockout,blender/assets/char_traveler.py,Versao estilizada feita por script (sem esqueleto); trocar por MetaHuman; budget 0 = nao validado no Blender
 Char_Traveler_Cape_01,Char,BL-script + Chaos Cloth,15000,0,planned,,Capa com capuz fundo
 Prop_Glove_01,Prop,BL-script,4000,12,blockout,blender/scenes/blockout_clearing.py,Luva de couro mao direita
 Prop_Backpack_01,Prop,BL-script + fisica,8000,12,blockout,blender/scenes/blockout_clearing.py,

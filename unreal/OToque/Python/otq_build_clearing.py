@@ -70,6 +70,9 @@ def import_meshes():
         sm.set_editor_property("convert_scene", True)
         sm.set_editor_property("force_front_x_axis", False)   # a conversao de eixos em otq_convert supoe isso
         sm.set_editor_property("import_uniform_scale", 1.0)
+        # reimportar por cima perde materiais novos (a malha sai xadrez): apaga antes
+        if unreal.EditorAssetLibrary.does_asset_exist(f"{dest}/{name}"):
+            unreal.EditorAssetLibrary.delete_asset(f"{dest}/{name}")
         task = unreal.AssetImportTask()
         task.set_editor_property("filename", str(fbx))
         task.set_editor_property("destination_path", dest)
