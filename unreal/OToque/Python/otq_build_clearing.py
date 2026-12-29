@@ -36,6 +36,7 @@ FOLDER = {"Tree": "Environment", "Rock": "Environment", "Root": "Environment", "
 TAG = "OTQ_Blockout"
 # Lua: mesma rotacao do Light_Moon_01 do blockout_clearing.py (Euler XYZ, graus)
 MOON_EULER = (55.0, 0.0, 30.0)
+EXPOSURE_BIAS = 3.5
 
 assets = unreal.AssetToolsHelpers.get_asset_tools()
 actors_sub = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -64,7 +65,6 @@ def import_meshes():
         opts.set_editor_property("import_materials", True)
         opts.set_editor_property("import_textures", False)
         opts.set_editor_property("mesh_type_to_import", unreal.FBXImportType.FBXIT_STATIC_MESH)
-        opts.texture_import_data.set_editor_property("material_search_location", unreal.MaterialSearchLocation.ALL_ASSETS)
         sm = opts.static_mesh_import_data
         sm.set_editor_property("combine_meshes", True)
         sm.set_editor_property("convert_scene", True)
@@ -141,6 +141,7 @@ def place_layout(meshes, animated):
                 comp.set_mobility(unreal.ComponentMobility.MOVABLE)
             if item["collection"] == "ReflectionOnly":   # PLANO 3.2, opcao A: so aparece em reflexos
                 comp.set_render_in_main_pass(False)
+                comp.set_editor_property("render_in_depth_pass", False)   # senao deixa um recorte preto na imagem
                 comp.set_cast_shadow(False)
             by_name[item["object"]] = a
     return by_name
@@ -156,9 +157,23 @@ def add_lights():
     lc.set_light_color(unreal.LinearColor(0.6, 0.7, 1.0, 1.0))
     fog = actors_sub.spawn_actor_from_class(unreal.ExponentialHeightFog, unreal.Vector(0, 0, 0))
     tag(fog, "FX_Fog_01", "Blockout/Lights")
-    fog.get_editor_property("component").set_volumetric_fog(True)   # a criatura precisa de nevoa iluminada atras
+    fc = fog.get_editor_property("component")
+    fc.set_volumetric_fog(True)   # a criatura precisa de nevoa iluminada atras
+    fc.set_fog_density(0.002)     # o padrao (0.02) cobre a clareira inteira
+    fc.set_editor_property("fog_inscattering_luminance", unreal.LinearColor(0.004, 0.006, 0.014, 1.0))   # ceu do Blender
     sky = actors_sub.spawn_actor_from_class(unreal.SkyLight, unreal.Vector(0, 0, 500))
     tag(sky, "Light_Sky_01", "Blockout/Lights")
+    # exposicao fixa: com a automatica a cena de noite sai preta ou cinza
+    ppv = actors_sub.spawn_actor_from_class(unreal.PostProcessVolume, unreal.Vector(0, 0, 0))
+    tag(ppv, "FX_Exposure_01", "Blockout/Lights")
+    ppv.set_editor_property("unbound", True)
+    pp = ppv.get_editor_property("settings")
+    for key, value in (("auto_exposure_method", unreal.AutoExposureMethod.AEM_MANUAL),
+                       ("auto_exposure_apply_physical_camera_exposure", False),
+                       ("auto_exposure_bias", EXPOSURE_BIAS)):
+        pp.set_editor_property("override_" + key, True)
+        pp.set_editor_property(key, value)
+    ppv.set_editor_property("settings", pp)
 
 
 def spawn_cameras(anim):

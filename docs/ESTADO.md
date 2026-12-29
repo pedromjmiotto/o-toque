@@ -32,11 +32,11 @@ Leia este arquivo primeiro. Ele resume decisões, pendências e próximos passos
 ## Pendências
 1. **Vozes (40?):** o roteiro é sem diálogo. Falta definir o que as vozes fazem (sussurros, respiração, outra coisa), quantas são e quantas falas cada uma tem. Só então escrever o passo a passo do Google AI Studio. Não usar voz real sem autorização. Conferir os termos de uso do Google sobre áudio comercial.
 2. **Conexão com o PC:** o autor não vai ao computador. Quem faz a parte do PC é a mãe, com `TUTORIAL_PC.md`.
-3. **Projeto da Unreal:** script escrito (`unreal/OToque/Python/otq_build_clearing.py`), **ainda não rodado numa Unreal**. Falta: rodar no PC e corrigir o que a API da versão instalada recusar; olhar o teste da criatura no reflexo (ela é posta com `Render In Main Pass` desligado); câmera dos planos 16 e 17; materiais que leem o `MPC_Transform` (o chão ainda não vira espelho na Unreal).
+3. **Projeto da Unreal:** `unreal/OToque/Python/otq_build_clearing.py` **rodou na Unreal 5.9** (PC do autor): 20 malhas, 357 objetos, 15 câmeras, 17 marcadores e 15 cortes conferidos; prévia em `render/previews/_unreal_contact_sheet.png` (poses do frame 0). Falta: assistir a sequência no Sequencer; testar a criatura no reflexo (ela está fora do passe principal e de profundidade); câmera dos planos 16 e 17; materiais que leem o `MPC_Transform` (o chão ainda não vira espelho na Unreal).
 4. **Materiais e efeitos:** cristal (duas instâncias da mesma árvore), chão que vira espelho, membrana na pedra, ondulação da mochila, onda de luz, folhas com Niagara.
 5. **Personagem:** MetaHuman criado no PC, retarget das animações e refino.
 6. **Névoa iluminada** atrás da criatura, para ela aparecer como silhueta.
 7. **Render final:** Movie Render Queue, 24 fps, 2.39:1.
 
 ## Próximo passo sugerido
-Rodar `otq_build_clearing.py` no PC (TUTORIAL_PC, Parte 8) e corrigir o que falhar. Depois, confirmar com o autor o uso das vozes.
+Materiais que leem o `MPC_Transform` (chão espelho) e, com eles, o teste da criatura no reflexo. Confirmar com o autor o uso das vozes.

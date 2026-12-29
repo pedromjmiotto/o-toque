@@ -5,3 +5,6 @@ unreal/OToque/Binaries/
 unreal/OToque/DerivedDataCache/
 unreal/OToque/Intermediate/
 unreal/OToque/Saved/
+# gerado pelo editor ou pelo otq_build_clearing.py (o Config tem token)
+unreal/OToque/Config/
+unreal/OToque/Content/OToque/
